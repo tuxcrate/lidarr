@@ -16,7 +16,7 @@ tracks:
     upstream:
       datasource: github-releases
       depName: Lidarr/Lidarr
-      version: "3.2.1.5196"
+      version: "4.0.0.5292"
     prerelease: true
     tags:
       - "${version}-prerelease"
